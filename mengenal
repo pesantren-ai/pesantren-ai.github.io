@@ -10,6 +10,7 @@ HTML
 body{font-family:Arial,sans-serif;margin:0;background:#f4f6f0;color:#222;line-height:1.7}
 header{background:#0B5E3F;color:#fff;text-align:center;padding:20px 14px}
 header h1{margin:0;font-size:26px}
+header p{margin:6px 0 0;font-size:14px}
 .wrap{max-width:640px;margin:0 auto;padding:14px}
 .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
 .btn-kembali{display:block;width:100%;padding:13px;margin:12px 0;border-radius:10px;background:#0B5E3F;color:#fff;font-size:15px;font-weight:800;text-align:center;text-decoration:none}
@@ -22,6 +23,7 @@ footer .btn-kembali{background:#C9A227;color:#fff}
 
 <header>
 <h1>Mengenal PESANTREN AI</h1>
+<p>Pesantren Online Gratis Untuk Ummat</p>
 </header>
 
 <div class="wrap">
@@ -30,18 +32,50 @@ footer .btn-kembali{background:#C9A227;color:#fff}
 <a class="btn-kembali" href="https://pesantren-ai.github.io/">&#8592; Kembali ke Menu Utama</a>
 
 <div class="card">
-<!-- ===== ISI BISA DIEDIT / DITEMPEL MULAI DI SINI ===== -->
+<!-- ===== ISI MENGENAL : BISA DIEDIT / DITEMPEL MULAI DI SINI ===== -->
 
-<h2>Mengenal PESANTREN AI</h2>
-
+<h2>Apa Itu PESANTREN AI?</h2>
 <p>
 PESANTREN AI adalah Pesantren Online Gratis Untuk Ummat.
-Belajar Ilmu Agama Dari Data Kitab Pesantren Ahlussunnah Waljama'ah.
+Tempat belajar Ilmu Agama Dari Data Kitab Pesantren Ahlussunnah Waljama'ah,
+tanpa batas ruang dan waktu.
 </p>
 
+<h2>Program Akhirat Gratis untuk Ummat</h2>
 <p>
-Program Akhirat Gratis untuk Ummat.<br>
+Semua materi terbuka untuk ummat.<br>
 Tanpa Pendaftaran &bull; Tanpa Sandi &bull; Tanpa Biaya &bull; Tanpa Donasi &bull; Langsung Belajar.
+</p>
+<p>
+Silakan belajar, amalkan, dan sebarkan kebaikan.
+Pahalanya kita harapkan dari Allah SWT.
+</p>
+
+<h2>Apa Saja yang Dipelajari?</h2>
+<p>
+<b>3 Ilmu Pokok:</b> Tauhid, Fikih, Tasawuf.<br>
+<b>Kajian Khusus:</b> Tafsir Al-Qur'an, Syarah Hadist, Ilmu Hikmah.<br>
+<b>12 Fan:</b> Sharaf, Bayan, Ma'ani, Nahwu, Qafiyah, Syair, 'Arudh,
+Isytiqaq, Khat, Insya', Muhadharat, Lughoh.<br>
+<b>Layanan Ummat:</b> Kalkulator Waris (Faraid), Tata Cara Wudhu,
+Tata Cara Sholat, Doa Harian.
+</p>
+<p>Semua pilihan materi ada di Menu Utama.</p>
+
+<h2>Adab Belajar</h2>
+<p>
+1. Niatkan belajar karena Allah.<br>
+2. Belajar dengan adab kepada guru dan ulama.<br>
+3. Amalkan ilmu yang dipelajari.<br>
+4. Materi ini tidak untuk diperjualbelikan.<br>
+5. Jika menemukan kekeliruan, mohon koreksi dengan adab.
+</p>
+
+<h2>Pengelola</h2>
+<p>
+Dikelola oleh Kang Badar.<br>
+WA: <a href="https://wa.me/6281573960016" target="_blank" rel="noopener">081573960016</a><br>
+Email: <a href="mailto:pesantrenkangbadar@gmail.com">pesantrenkangbadar@gmail.com</a>
 </p>
 
 <!-- ===== BATAS ISI EDIT / TEMPEL ===== -->
