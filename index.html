@@ -25,8 +25,8 @@ button,.btn{width:100%;padding:13px 12px;border:none;border-radius:10px;backgrou
 .popup{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:2000;display:none;align-items:flex-end;justify-content:center}.popup.buka{display:flex}.popup-box{background:#fff;border-radius:16px 16px 0 0;width:100%;max-width:520px;max-height:92dvh;overflow-y:auto;padding:20px;text-align:center}
 @media(min-width:600px){.popup{align-items:center;padding:16px}.popup-box{border-radius:14px}}
 .linkbox{background:#f4f6f0;border:1px dashed #0B5E3F;border-radius:10px;padding:12px;word-break:break-all;font-weight:700;margin:12px 0;font-size:13px}
-#menuPokok button,#menuKhusus button,#menuFan button,#menuLayanan button,#menuTentang button{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25);box-shadow:0 4px 10px rgba(0,0,0,.18);transition:transform .15s}
-#menuPokok button:hover,#menuKhusus button:hover,#menuFan button:hover,#menuLayanan button:hover,#menuTentang button:hover{transform:translateY(-2px) scale(1.02)}
+#menuPokok a,#menuKhusus a,#menuFan a,#menuLayanan a,#menuTentang a{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25);box-shadow:0 4px 10px rgba(0,0,0,.18);transition:transform .15s}
+#menuPokok a:hover,#menuKhusus a:hover,#menuFan a:hover,#menuLayanan a:hover,#menuTentang a:hover{transform:translateY(-2px) scale(1.02)}
 .warna-tauhid{background:linear-gradient(135deg,#0B5E3F,#C9A227)}.warna-fikih{background:linear-gradient(135deg,#0B3D91,#2196F3)}.warna-tasawuf{background:linear-gradient(135deg,#00695C,#26C6DA)}
 .warna-tafsir{background:linear-gradient(135deg,#1B5E20,#66BB6A)}.warna-hadist{background:linear-gradient(135deg,#6A1B2A,#E53935)}.warna-hikmah{background:linear-gradient(135deg,#4A148C,#AB47BC)}
 .warna-sharaf{background:linear-gradient(135deg,#EF6C00,#FFB300)}.warna-bayan{background:linear-gradient(135deg,#1565C0,#4FC3F7)}.warna-maani{background:linear-gradient(135deg,#00838F,#4DD0E1)}.warna-nahwu{background:linear-gradient(135deg,#2E7D32,#AED581)}.warna-qafiyah{background:linear-gradient(135deg,#6D4C41,#BCAAA4)}.warna-syair{background:linear-gradient(135deg,#AD1457,#F06292)}.warna-arudh{background:linear-gradient(135deg,#283593,#7986CB)}.warna-isytiqaq{background:linear-gradient(135deg,#00695C,#80CBC4)}.warna-khat{background:linear-gradient(135deg,#4E342E,#FF8A65)}.warna-insya{background:linear-gradient(135deg,#7B1FA2,#E1BEE7)}.warna-muhadharat{background:linear-gradient(135deg,#C62828,#FF7043)}.warna-lughoh{background:linear-gradient(135deg,#37474F,#90A4AE)}
@@ -45,7 +45,7 @@ button,.btn{width:100%;padding:13px 12px;border:none;border-radius:10px;backgrou
 <div class="wrap">
 <div class="card"><b>Alhamdulillah, Selamat Datang</b><br>PESANTREN AI<br><span style="font-size:13px;color:#444">Semua materi terbuka untuk ummat. Silakan belajar, amalkan, dan sebarkan kebaikan. Tidak perlu daftar, tidak perlu sandi. Pahalanya kita harapkan dari Allah SWT.</span></div>
 <div class="card" id="menuUtama"><h2>Menu Materi Gratis</h2>
-<p class="kecil" style="background:#FFF8DC;border:1px solid #C9A227;border-radius:8px;padding:10px">📌 Klik menu di bawah → lihat link → klik <b>Buka Halaman Terpisah</b></p>
+<p class="kecil" style="background:#FFF8DC;border:1px solid #C9A227;border-radius:8px;padding:10px">📌 Klik menu di bawah, langsung terbuka halamannya</p>
 <h3>Tentang PESANTREN AI</h3><div id="menuTentang" class="menu-grid"></div>
 <h3>3 Ilmu Pokok</h3><div id="menuPokok" class="menu-grid"></div>
 <h3>Kajian Khusus</h3><div id="menuKhusus" class="menu-grid"></div>
@@ -60,11 +60,6 @@ button,.btn{width:100%;padding:13px 12px;border:none;border-radius:10px;backgrou
 <div class="tombol-mengambang" id="tombolMengambang"><a href="#menuUtama">&#127968; Menu Utama</a></div>
 <footer><b>Belajar Islam Tanpa Batas Ruang dan Waktu.</b><br>Program Akhirat Gratis untuk Ummat &bull; Dikelola oleh Kang Badar.<br><br><b>Office Maktabah:</b><br>Kp. Sukatani Rt.05 Rw.03 Desa Wangunsari Kec. Cisolok Kab. Sukabumi Jawa Barat - Kode Pos: 43366<br>Hp. <a href="https://wa.me/6281573960016" target="_blank" rel="noopener">081573960016</a> &nbsp; E-Mail: <a class="email" href="mailto:pesantrenkangbadar@gmail.com">pesantrenkangbadar@gmail.com</a>
 <div class="dukungan">Website: <a href="https://pesantren-ai.github.io/" target="_blank" rel="noopener">pesantren-ai.github.io</a> &bull; Website ini didukung oleh <a href="https://pompaindoutama.github.io" target="_blank" rel="noopener">POMPA INDO UTAMA</a></div></footer>
-<div class="popup" id="popupLink" role="dialog" aria-modal="true" aria-labelledby="popupJudul"><div class="popup-box"><h2 id="popupJudul">Materi</h2>
-<p class="kecil">Silakan buka link halaman terpisah ini:</p><div class="linkbox" id="popupLinkTeks"></div>
-<a class="btn emas" id="popupBuka" href="#" target="_blank" rel="noopener">Buka Halaman Terpisah &rarr;</a>
-<button type="button" class="btn-kembali" id="btnKembaliMenu">&#8592; Kembali ke Menu Utama</button>
-<button type="button" class="kembali" id="btnTutupPopup">Tutup</button></div></div>
 <script>
 var BASE='https://pesantren-ai.github.io/';
 var TENTANG=[{judul:'Mengenal PESANTREN AI',slug:'mengenal'},{judul:'Visi & Misi',slug:'visi-misi'},{judul:'Pengelola - Kang Badar',slug:'pengelola'},{judul:'Hubungi Kami',slug:'hubungi'}];
@@ -72,15 +67,9 @@ var POKOK=[{judul:'Tauhid',slug:'tauhid'},{judul:'Fikih',slug:'fikih'},{judul:'T
 var KHUSUS=[{judul:"Tafsir Al-Qur'an",slug:'tafsir'},{judul:'Syarah Hadist',slug:'hadist'},{judul:'Ilmu Hikmah',slug:'hikmah'}];
 var FAN=[{judul:'(1) Sharaf',slug:'sharaf'},{judul:'(2) Bayan',slug:'bayan'},{judul:'(3) Ma\u2018ani',slug:'maani'},{judul:'(4) Nahwu',slug:'nahwu'},{judul:'(5) Qafiyah',slug:'qafiyah'},{judul:'(6) Syair',slug:'syair'},{judul:'(7) \u2018Arudh',slug:'arudh'},{judul:'(8) Isytiqaq',slug:'isytiqaq'},{judul:'(9) Khat (tulisan)',slug:'khat'},{judul:'(10) Insya\u2019',slug:'insya'},{judul:'(11) Muhadharat',slug:'muhadharat'},{judul:'(12) Lughoh',slug:'lughoh'}];
 var LAYANAN=[{judul:'Kalkulator Waris (Faraid)',url:BASE+'kalkulator-waris/',slug:'waris'},{judul:'Kalkulator Zakat',url:BASE+'kalkulator-zakat/',slug:'zakat'},{judul:'Daftar Kitab Pesantren',url:BASE+'daftar-kitab/',slug:'kitab'},{judul:'Doa Harian',slug:'doa'}];
-function isiMenu(id,list){var el=document.getElementById(id);el.innerHTML='';list.forEach(function(m){var b=document.createElement('button');b.type='button';b.className='warna-'+m.slug;b.textContent=m.judul;b.setAttribute('aria-label','Buka '+m.judul);b.onclick=function(){bukaMenu(m)};el.appendChild(b)})}
+function isiMenu(id,list){var el=document.getElementById(id);el.innerHTML='';list.forEach(function(m){var a=document.createElement('a');a.href=m.url||BASE+m.slug+'/';a.className='btn warna-'+m.slug;a.textContent=m.judul;a.setAttribute('aria-label','Buka '+m.judul);el.appendChild(a)})}
 function renderSemua(){isiMenu('menuTentang',TENTANG);isiMenu('menuPokok',POKOK);isiMenu('menuKhusus',KHUSUS);isiMenu('menuFan',FAN);isiMenu('menuLayanan',LAYANAN)}
-function bukaMenu(m){var url=m.url||BASE+m.slug+'/';popupJudul.textContent=m.judul;popupLinkTeks.textContent=url;popupBuka.href=url;popupLink.classList.add('buka');document.body.style.overflow='hidden';popupBuka.focus()}
-function tutupPopup(){popupLink.classList.remove('buka');document.body.style.overflow='';cekTombolMengambang()}
-function kembaliKeMenu(){tutupPopup();menuUtama.scrollIntoView({behavior:'smooth'})}
-btnTutupPopup.onclick=tutupPopup;btnKembaliMenu.onclick=kembaliKeMenu;
-popupLink.onclick=function(e){if(e.target===this)tutupPopup()};
-document.onkeydown=function(e){if(e.key==='Escape')tutupPopup()};
-function cekTombolMengambang(){var r=menuUtama.getBoundingClientRect();tombolMengambang.classList.toggle('tampil',!popupLink.classList.contains('buka')&&(r.bottom<0||r.top>innerHeight))}
+function cekTombolMengambang(){var r=menuUtama.getBoundingClientRect();tombolMengambang.classList.toggle('tampil',(r.bottom<0||r.top>innerHeight))}
 addEventListener('scroll',cekTombolMengambang,{passive:true});addEventListener('resize',cekTombolMengambang);
 renderSemua();cekTombolMengambang();
 </script>
